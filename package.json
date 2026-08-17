@@ -1,0 +1,14 @@
+{
+  "name": "start-express-pg",
+  "version": "1.0.0",
+  "description": "Starting point for the ingrid.fyi Node.js backend track - Express + PostgreSQL, local only",
+  "license": "MIT",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "4.21.2",
+    "pg": "8.13.1"
+  }
+}
